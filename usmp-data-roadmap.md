@@ -1,4 +1,4 @@
-# NPI / USMP data roadmap — v0.4
+# NPI / USMP data roadmap — Version 1
 Status: proposed implementation contract, not an operational database.
 ## Charter
 Non-Proprietary Intelligence (NPI) enables independently discoverable principles to be investigated through traceable evidence, reproducible mathematics and competing interpretations. Respect copyright, attribution, cultural sovereignty and restricted knowledge. No source or model gains automatic epistemic priority through institutional affiliation. No model may silently replace another's score.
@@ -41,3 +41,10 @@ E. Expand by cell, epoch and source inventory in batches; prioritize missing cov
 PostgreSQL/PostGIS for spatial/relational data; object storage for permitted source assets; job queue and reproducible workers for extraction and computation; immutable manifests and audit events; public read API and authenticated submissions. Start with staging and no production schema changes until tests pass. Large raster data remain external or in object storage, with references and hashes in database. No need to place bulk imagery in Git.
 ## Success criteria
 Every published score traceable to an evidence snapshot and rubric; competing scores viewable side by side; deterministic metrics reproducible; uncertainty and missingness explicit; no silent overwrites; independently assessed extraction quality; survey coverage measurable; sensitive data protected. Planetary-scale completeness is an aspirational target rather than a claim of coverage.
+
+## Version 1 representational extensions
+- Evidence asset: stable asset ID, site/observation links, original and derivative hashes, source/creator/rights/access, represented epoch, acquisition timestamp, footprint/CRS, resolution, processing chain and measurement readiness. Keep original permitted files separate from optimized web derivatives; link optical imagery and LiDAR products by acquisition and location. No bulk raster storage in Git.
+- Morphological layer: separate artifact, structure and landscape geometry; record offset, overlap, orientation, bastion/corner topology, partial boundaries and construction phases independently. Do not force concentricity or fivefold symmetry.
+- Hydromorphological persistence: record epoch-specific shoreline distance and uncertainty, elevation, bank identity, confluence distance, visibility, sediment history and independent habitation evidence. Evaluate paired-bank and former-shoreline hypotheses using matched controls and survey effort. Maintain the USMP–PSP bridge through read-only references to existing PSP records.
+- Rotational/paired-state representation: record angular phase, cyclic or dihedral comparison group, handedness, reflection behavior, optional paired binary state and provenance. Qualitative semantic categories remain separate from measured periodic variables. Wave diagrams are conceptual until calibrated with observations.
+- Public Version 1 supersedes earlier working-draft labels; Git history remains intact for audit and reproduction.
