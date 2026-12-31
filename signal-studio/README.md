@@ -1,4 +1,4 @@
-# Signal Studio · v0.1
+# Signal Studio · v0.2
 
 A static, self-contained Geodetic Codex research interface. Open `index.html` in a browser (no server or network needed for the map, data, and controls), or serve this directory with any static HTTP server. Sources open external references. The repository's existing homepage links to this extension.
 
@@ -24,3 +24,12 @@ Adjacent latitude candidates within each hemisphere are exactly 1° apart in thi
 5. Expand the archaeological, paleontological, architectural and paleoenvironmental data layers with documented reference points and consent/sensitivity rules. Never publish non-public sensitive locations. For site-density testing require a matched sampling denominator and separate land/ocean exposure, survey effort and preservation.
 
 This interface is intentionally non-destructive: it does not alter existing Codex hypotheses or publish statistical claims. The research catalog is distinct from established observations.
+
+## Atlantic atlas and 60° update
+
+- `Atlantic_12W_atlas.csv`: 21 archaeology / cultural records and 9 environment records (30 total), including historical comparisons and unlocated features. UTF-8 CSV opens in Excel; this is reconnaissance, not an exhaustive gazetteer. The existing 35°40′E XLSX and its records are unchanged except atlas IDs in the combined data. Coordinates are public source references, not precision transects. Offsets refer to each record's atlas, and distance is a spherical parallel approximation (not survey-grade).
+- Four rows of 60° spacing at 20′ increments, generated in signed arcminutes from −7920, −7940, −7960, −7980. Each row has six points: add 3600′ per column. Row 3 includes 72°40′W and 107°20′E reported signals, with other row members predictions only. Mirrored 12°40′E and 72°40′E are separately registered. No new observation implied.
+- Both atlases selectable; core ±0.5°, regional ±2.5°, extended ±5° per atlas. Geometry may be soloed/muted; lines are schematic, no width inferred. 107°E and other full geographic inventories remain planned.
+- Sea-level scenario calculates current depth + assumed drop (400 ft = 121.92 m). Ampère survey https://pmc.ncbi.nlm.nih.gov/articles/PMC5790814/; regional sea-level source https://pmc.ncbi.nlm.nih.gov/articles/PMC11811164/; GEBCO https://www.gebco.net/data-products/gridded-bathymetry-data. No rasters downloaded or area measured. Ice cover, past elevation, local relative sea level and GIA remain distinct.
+- Fixed pole: for geodetic latitude phi, WGS84 N=a/sqrt(1-e² sin²(phi)); local eastward displacement u gives delta longitude in radians ≈u/(N cos(phi)). For 20′, multiply N cos(phi) by pi/540. Pure vertical rebound does not imply longitude motion. At 64°20′N, 20′ corresponds to ~16.1 km. Actual GIA horizontal velocities vary in magnitude and direction (https://doi.org/10.1029/2017JB015257). Moving pole: for a small hypothetical axis tilt delta, maximum first-order longitude coordinate effect ≈delta tan(phi) for an appropriately oriented tilt; not fixed-axis motion or evidence of GIA. A 10′ tilt is a sensitivity scenario, not observed paleo-pole displacement. Use actual time-dependent ice model and displacement/rotation fields, uncertainties and matched controls before claiming a match. Astronomical obliquity, polar motion, plate motion and geomagnetic poles are distinct.
+- Sources for the Atlantic records are row-level. Rekeiz, Nomoli, broad shelf features unlocated until verified; Yengema town and approximate Bizmoune points not suitable for narrow-corridor testing. Do not count historical or regional reference points as direct evidence for long-lived cultural connectivity. Debris/erosion, grid seams, resampling and independent DEM controls remain mandatory.
