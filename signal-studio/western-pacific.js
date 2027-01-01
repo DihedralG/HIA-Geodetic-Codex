@@ -1,0 +1,2388 @@
+// Atlas 007: Western Pacific candidate family; no terrain detections.
+(function(D){
+D.version="0.8";
+D.atlases.push({"id":"WP7","name":"Western Pacific · 167°–168°E","center_arcminutes":10040,"centerlines_arcminutes":[10020,10040,10060,10080],"anchors":[{"id":"N","arcminutes":10020,"status":"Geometric test coordinate; no independently verified terrain corridor"},{"id":"O","arcminutes":10040,"status":"Geometric test coordinate; no independently verified terrain corridor"},{"id":"P","arcminutes":10060,"status":"Geometric test coordinate; no independently verified terrain corridor"},{"id":"Q","arcminutes":10080,"status":"Geometric test coordinate; no independently verified terrain corridor"}]});
+D.archaeology.push(...[
+  {
+    "id": "WP002",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Chukotka, Russia",
+    "name": "Pegtymel rock art",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Unplotted rock art landscape",
+    "kind": "Bedrock petroglyphs",
+    "chronology": "Holocene; individual panel ages uncertain",
+    "confidence": "Low for individual engravings",
+    "hydrology": "Pegtymel River",
+    "geology": "Sandstone cliffs",
+    "observation": "Published expedition documents rock engravings along the river.",
+    "limit": "Do not equate motif resemblance with common authorship; no verified public point here.",
+    "coordinate_source": null,
+    "evidence_source": "https://rockart-studies.ru/pdf/Devlet%20E.G.%20Pegttymelskaya%20tetrad_2006.pdf",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP003",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Kamchatka, Russia",
+    "name": "Ushki Lake complex",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Regional archaeological complex; exact loci withheld",
+    "kind": "Late Pleistocene settlement",
+    "chronology": "Earliest reassessed ~13,000 cal BP",
+    "confidence": "High revised radiocarbon chronology; site phases differ",
+    "hydrology": "Lake margin",
+    "geology": "Volcanic and lake deposits",
+    "observation": "Re-dating revised earlier claims for settlement age.",
+    "limit": "Western comparison; no burial coordinates.",
+    "coordinate_source": null,
+    "evidence_source": "https://doi.org/10.1126/science.1086555",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP008",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Marshall Islands",
+    "name": "Bikini Atoll",
+    "lat": 11.6,
+    "lon": 165.38055555555556,
+    "offset": -1.6194444444444116,
+    "arcmin": -97.1666666666647,
+    "parallel_km": 176.61754821521131,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -1.6194444444444116,
+        "arcmin": -97.1666666666647,
+        "parallel_km": 176.61754821521131,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -1.9527777777777828,
+        "arcmin": -117.16666666666697,
+        "parallel_km": 212.9710744344706,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -2.2861111111110404,
+        "arcmin": -137.16666666666242,
+        "parallel_km": 249.32460065371762,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -2.6194444444444116,
+        "arcmin": -157.1666666666647,
+        "parallel_km": 285.6781268729769,
+        "band": "Extended"
+      }
+    ],
+    "scope": "UNESCO property reference",
+    "kind": "Modern cultural landscape / displacement",
+    "chronology": "20th century CE",
+    "confidence": "High historical documentation",
+    "hydrology": "Coral lagoon",
+    "geology": "Reef atoll",
+    "observation": "World Heritage property records historic impacts and displacement.",
+    "limit": "Not ancient architecture; lagoon maximum depth is not the point depth.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1339/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1339/",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "11.6000000, 165.3805556 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP009",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Marshall Islands",
+    "name": "Kwajalein Islet archaeology",
+    "lat": 9.083333333333334,
+    "lon": 167.33333333333334,
+    "offset": 0,
+    "arcmin": 0,
+    "parallel_km": 0,
+    "band": "Core",
+    "nearest_anchor": "O",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.33333333333337123,
+        "arcmin": 20.000000000002274,
+        "parallel_km": 36.64423006063089,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 0,
+        "arcmin": 0,
+        "parallel_km": 0,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -0.33333333333325754,
+        "arcmin": -19.999999999995453,
+        "parallel_km": 36.64423006061839,
+        "band": "Core"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.6666666666666288,
+        "arcmin": -39.999999999997726,
+        "parallel_km": 73.28846012124927,
+        "band": "Regional"
+      }
+    ],
+    "scope": "Marine Regions atoll reference; not excavation",
+    "kind": "Atoll settlement",
+    "chronology": "Lower cultural layer c. 100 BCE–1 CE",
+    "confidence": "Moderate published archaeological chronology",
+    "hydrology": "Atoll lagoon and freshwater lens",
+    "geology": "Coral reef sediments",
+    "observation": "Excavation documents early habitation in the atoll.",
+    "limit": "Atoll reference is not an excavation coordinate.",
+    "coordinate_source": "https://www.marineregions.org/gazetteer.php?id=21615&p=details",
+    "evidence_source": "https://micronesica.org/sites/default/files/supp02-19ed.pdf",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "9.0833333, 167.3333333 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP011",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Micronesia",
+    "name": "Nan Madol",
+    "lat": 6.839722222222222,
+    "lon": 158.33083333333332,
+    "offset": -8.669166666666683,
+    "arcmin": -520.150000000001,
+    "parallel_km": 958.2246444999035,
+    "band": "Outside",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -8.669166666666683,
+        "arcmin": -520.150000000001,
+        "parallel_km": 958.2246444999035,
+        "band": "Outside"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -9.002500000000055,
+        "arcmin": -540.1500000000033,
+        "parallel_km": 995.0688103943576,
+        "band": "Outside"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -9.335833333333312,
+        "arcmin": -560.1499999999987,
+        "parallel_km": 1031.912976288799,
+        "band": "Outside"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -9.669166666666683,
+        "arcmin": -580.150000000001,
+        "parallel_km": 1068.7571421832529,
+        "band": "Outside"
+      }
+    ],
+    "scope": "UNESCO property reference",
+    "kind": "Basalt and coral monumental architecture",
+    "chronology": "c. 1200–1500 CE",
+    "confidence": "High broad period; architecture phases differ",
+    "hydrology": "Lagoon and tidal canals",
+    "geology": "Basalt / coral reef",
+    "observation": "Constructed islets and monumental stone architecture.",
+    "limit": "Outside-band architectural control.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1503/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1503/",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "6.8397222, 158.3308333 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP012",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Solomon Islands",
+    "name": "Nanggu, Nendö",
+    "lat": -10.789613888888889,
+    "lon": 166.02953055555557,
+    "offset": -0.9704694444444613,
+    "arcmin": -58.228166666667676,
+    "parallel_km": 106.13473612147166,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.9704694444444613,
+        "arcmin": -58.228166666667676,
+        "parallel_km": 106.13473612147166,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -1.3038027777777188,
+        "arcmin": -78.22816666666313,
+        "parallel_km": 142.58951125771296,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.63713611111109,
+        "arcmin": -98.2281666666654,
+        "parallel_km": 179.04428639396664,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.9704694444444613,
+        "arcmin": -118.22816666666768,
+        "parallel_km": 215.49906153022036,
+        "band": "Regional"
+      }
+    ],
+    "scope": "Public scholarly Lapita database reference",
+    "kind": "Lapita settlement / ceramics",
+    "chronology": "Lapita horizon, late second to first millennium BCE",
+    "confidence": "Moderate broad cultural horizon; not direct date for all artifacts",
+    "hydrology": "Coastal island",
+    "geology": "Island sediments",
+    "observation": "Published Lapita site inventory records pottery.",
+    "limit": "No chronological continuity inferred.",
+    "coordinate_source": "https://lapita.ihp.sinica.edu.tw/info.php?id=2",
+    "evidence_source": "https://lapita.ihp.sinica.edu.tw/info.php?id=2",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "-10.7896139, 166.0295306 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP014",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Vanuatu",
+    "name": "Chief Roi Mata’s Domain",
+    "lat": -17.628069444444446,
+    "lon": 168.17771944444445,
+    "offset": 0.17771944444439214,
+    "arcmin": 10.663166666663528,
+    "parallel_km": 18.860436816246672,
+    "band": "Core",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 1.1777194444443921,
+        "arcmin": 70.66316666666353,
+        "parallel_km": 124.98521610086821,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 0.8443861111111346,
+        "arcmin": 50.663166666668076,
+        "parallel_km": 89.61028967266908,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 0.5110527777777634,
+        "arcmin": 30.663166666665802,
+        "parallel_km": 54.23536324445788,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 0.17771944444439214,
+        "arcmin": 10.663166666663528,
+        "parallel_km": 18.860436816246672,
+        "band": "Core"
+      }
+    ],
+    "scope": "Public UNESCO property point; not burial location",
+    "kind": "Cultural landscape / oral history",
+    "chronology": "Around 1600 CE",
+    "confidence": "High documented heritage; oral and archaeological evidence",
+    "hydrology": "Efate coastal waters",
+    "geology": "Volcanic islands and reef",
+    "observation": "Property combines oral history and archaeological evidence.",
+    "limit": "Public property reference only.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1280/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1280/",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "-17.6280694, 168.1777194 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP015",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Vanuatu",
+    "name": "Teouma",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Sensitive cemetery and settlement; unplotted",
+    "kind": "Lapita cemetery and settlement",
+    "chronology": "c. 3000 cal BP",
+    "confidence": "High radiocarbon chronology; individual contexts vary",
+    "hydrology": "Coastal terrace",
+    "geology": "Reef limestone and sediment",
+    "observation": "Direct dating supports early Lapita occupation.",
+    "limit": "No burial coordinates; do not infer shared origin from longitude.",
+    "coordinate_source": null,
+    "evidence_source": "https://doi.org/10.1016/j.jas.2014.07.002",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP016",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Vanuatu",
+    "name": "Espiritu Santo early settlement",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Island-scale research; no site point",
+    "kind": "Archaeological settlement",
+    "chronology": "Earliest reported ~3000 BP",
+    "confidence": "Moderate regional chronology",
+    "hydrology": "Big Bay / Port Olry coast",
+    "geology": "Coastal sediments and uplifted reef",
+    "observation": "Published regional synthesis describes early settlement.",
+    "limit": "No fabricated site reference.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2025.1613262/full",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP017",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Vanuatu",
+    "name": "Cape Cumberland irrigated agriculture",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Regional research reference; unplotted",
+    "kind": "Agricultural landscape",
+    "chronology": "~1000 BP in regional study",
+    "confidence": "Moderate study synthesis",
+    "hydrology": "Irrigation and stream systems",
+    "geology": "Uplifted island landscape",
+    "observation": "Published work examines development of irrigated agriculture.",
+    "limit": "No exact feature coordinates; no global relationship claimed.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2025.1613262/full",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP019",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Caledonia",
+    "name": "Lapita type site (Foué)",
+    "lat": -21.04698888888889,
+    "lon": 164.79018694444443,
+    "offset": -2.2098130555555144,
+    "arcmin": -132.58878333333087,
+    "parallel_km": 229.6831659197094,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -2.2098130555555144,
+        "arcmin": -132.58878333333087,
+        "parallel_km": 229.6831659197094,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -2.5431463888888857,
+        "arcmin": -152.58878333333314,
+        "parallel_km": 264.329108079433,
+        "band": "Extended"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -2.876479722222257,
+        "arcmin": -172.5887833333354,
+        "parallel_km": 298.9750502391567,
+        "band": "Extended"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -3.2098130555555144,
+        "arcmin": -192.58878333333087,
+        "parallel_km": 333.6209923988685,
+        "band": "Extended"
+      }
+    ],
+    "scope": "Published archaeological database reference",
+    "kind": "Lapita pottery type locality",
+    "chronology": "Lapita horizon, late second to first millennium BCE",
+    "confidence": "Moderate broad cultural horizon",
+    "hydrology": "Coastal peninsula",
+    "geology": "Coastal sediment and reef",
+    "observation": "Type locality for named Lapita archaeological tradition.",
+    "limit": "Not a direct date for every deposit.",
+    "coordinate_source": "https://lapita.ihp.sinica.edu.tw/info.php?id=10",
+    "evidence_source": "https://lapita.ihp.sinica.edu.tw/info.php?id=10",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "-21.0469889, 164.7901869 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP024",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Norfolk Island",
+    "name": "Kingston and Arthurs Vale",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Public heritage landscape; location not independently verified in this pass",
+    "kind": "Polynesian settlement / colonial archaeology",
+    "chronology": "Pre-European settlement; convict era 1788–1855",
+    "confidence": "High heritage documentation; exact early phases not assigned",
+    "hydrology": "Coastal plain",
+    "geology": "Volcanic island and coastal sediment",
+    "observation": "Australian government documents early Polynesian evidence and later occupation.",
+    "limit": "No burial or excavation point.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.dcceew.gov.au/parks-heritage/heritage/places/national/kavha",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP028",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Aotearoa New Zealand",
+    "name": "Wairau Bar",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Sensitive archaeological landscape; no point",
+    "kind": "Early Polynesian settlement",
+    "chronology": "Early 14th century CE",
+    "confidence": "High published chronology",
+    "hydrology": "Coastal river mouth",
+    "geology": "Alluvial / coastal deposits",
+    "observation": "Early settlement chronology from archaeological research.",
+    "limit": "Comparison for colonization; no burial location.",
+    "coordinate_source": null,
+    "evidence_source": "https://blogs.otago.ac.nz/globalmigration/files/2018/09/Walter-et-al-2017.pdf",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP030",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Aotearoa New Zealand",
+    "name": "Takiroa rock art",
+    "lat": -44.842946,
+    "lon": 170.64471,
+    "offset": 2.644710000000032,
+    "arcmin": 158.6826000000019,
+    "parallel_km": 209.09589959794462,
+    "band": "Extended",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 3.644710000000032,
+        "arcmin": 218.6826000000019,
+        "parallel_km": 288.15783818400587,
+        "band": "Extended"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 3.3113766666666606,
+        "arcmin": 198.68259999999964,
+        "parallel_km": 261.8038586553158,
+        "band": "Extended"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 2.9780433333332894,
+        "arcmin": 178.68259999999736,
+        "parallel_km": 235.44987912662572,
+        "band": "Extended"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 2.644710000000032,
+        "arcmin": 158.6826000000019,
+        "parallel_km": 209.09589959794462,
+        "band": "Extended"
+      }
+    ],
+    "scope": "Public geopark visitor reference",
+    "kind": "Māori rock painting",
+    "chronology": "Pre- and post-contact imagery; panel dates uncertain",
+    "confidence": "Low individual motif dating",
+    "hydrology": "Waitaki valley",
+    "geology": "Limestone shelter",
+    "observation": "Public heritage site documents Māori rock art.",
+    "limit": "Painted shelter, not carved petroglyph; no equivalence assumed.",
+    "coordinate_source": "https://www.whitestonegeopark.nz/takiroa",
+    "evidence_source": "https://www.heritage.org.nz/list-details/7769/7769",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "-44.8429460, 170.6447100 (decimal conversion of published reference)",
+    "layer": "archaeology"
+  },
+  {
+    "id": "WP033",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Aotearoa New Zealand",
+    "name": "Riverton / Jacobs River estuary",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Publicly documented regional cultural landscape; no private or site point",
+    "kind": "Māori coastal occupation",
+    "chronology": "Pre- and post-contact context",
+    "confidence": "Moderate heritage description",
+    "hydrology": "Estuary and river mouth",
+    "geology": "Coastal and alluvial sediments",
+    "observation": "Heritage record describes earlier Māori occupation and archaeological context.",
+    "limit": "No exact cultural feature coordinate.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.heritage.org.nz/list-details/9775/Kintail-Former",
+    "provenance": "Source-linked reconnaissance",
+    "original_coordinate": "Not established / withheld",
+    "layer": "archaeology"
+  }
+]);
+D.environment.push(...[
+  {
+    "id": "WP001",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Chukotka, Russia",
+    "name": "Lake El’gygytgyn",
+    "lat": 67.5,
+    "lon": 172.08333333333334,
+    "offset": 4.083333333333371,
+    "arcmin": 245.00000000000227,
+    "parallel_km": 174.44962723963022,
+    "band": "Extended",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 5.083333333333371,
+        "arcmin": 305.0000000000023,
+        "parallel_km": 217.17198493096785,
+        "band": "Outside"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 4.75,
+        "arcmin": 285,
+        "parallel_km": 202.9311990338537,
+        "band": "Extended"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 4.4166666666667425,
+        "arcmin": 265.00000000000455,
+        "parallel_km": 188.69041313674438,
+        "band": "Extended"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 4.083333333333371,
+        "arcmin": 245.00000000000227,
+        "parallel_km": 174.44962723963022,
+        "band": "Extended"
+      }
+    ],
+    "scope": "Published lake reference",
+    "kind": "Impact-crater lake / drill core",
+    "chronology": "3.6 million-year sediment record",
+    "confidence": "High age-model chronology; variable resolution",
+    "hydrology": "Closed crater lake",
+    "geology": "Impact crater; lacustrine sediments",
+    "observation": "Long Arctic climate sequence recovered from ~315 m sediment section.",
+    "limit": "Core length is not water depth; crater is not a corridor.",
+    "coordinate_source": "https://doi.org/10.5670/oceanog.2011.58",
+    "evidence_source": "https://doi.org/10.5670/oceanog.2011.58",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "67.5000000, 172.0833333 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP004",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Kamchatka, Russia",
+    "name": "Klyuchevskoy",
+    "lat": 56.056,
+    "lon": 160.642,
+    "offset": -6.357999999999947,
+    "arcmin": -381.47999999999683,
+    "parallel_km": 396.11943721051546,
+    "band": "Outside",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -6.357999999999947,
+        "arcmin": -381.47999999999683,
+        "parallel_km": 396.11943721051546,
+        "band": "Outside"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -6.6913333333333185,
+        "arcmin": -401.4799999999991,
+        "parallel_km": 416.8869446662438,
+        "band": "Outside"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -7.02466666666669,
+        "arcmin": -421.4800000000014,
+        "parallel_km": 437.6544521219722,
+        "band": "Outside"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -7.357999999999947,
+        "arcmin": -441.47999999999683,
+        "parallel_km": 458.42195957769354,
+        "band": "Outside"
+      }
+    ],
+    "scope": "GVP volcano reference",
+    "kind": "Active stratovolcano",
+    "chronology": "Holocene edifice",
+    "confidence": "High volcanic context",
+    "hydrology": "Snow and meltwater",
+    "geology": "Subduction volcanism",
+    "observation": "GVP documents the prominent volcanic cone.",
+    "limit": "Outside-band geological comparison.",
+    "coordinate_source": "https://volcano.si.edu/volcano.cfm?vn=300260",
+    "evidence_source": "https://volcano.si.edu/volcano.cfm?vn=300260",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "56.0560000, 160.6420000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP005",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Beringia",
+    "name": "Bering land bridge",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Regional paleogeographic feature",
+    "kind": "Submerged continental shelf",
+    "chronology": "Pleistocene lowstands; flooded during deglaciation",
+    "confidence": "High broad reconstruction; local shoreline time varies",
+    "hydrology": "Bering and Chukchi seas",
+    "geology": "Shallow continental shelf",
+    "observation": "Glacial lowstands exposed shelf between Asia and North America.",
+    "limit": "Not an exact point or passage at every stage.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-bering-land-bridge-national-preserve",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "Not established / withheld",
+    "layer": "environment"
+  },
+  {
+    "id": "WP006",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Russian Arctic",
+    "name": "Wrangel Island",
+    "lat": 71.1888888888889,
+    "lon": -179.71527777777777,
+    "offset": 12.284722222222229,
+    "arcmin": 737.0833333333337,
+    "parallel_km": 442.2872231201675,
+    "band": "Outside",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 13.284722222222229,
+        "arcmin": 797.0833333333337,
+        "parallel_km": 478.2902531536915,
+        "band": "Outside"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 12.951388888888914,
+        "arcmin": 777.0833333333348,
+        "parallel_km": 466.28924314251753,
+        "band": "Outside"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 12.618055555555543,
+        "arcmin": 757.0833333333326,
+        "parallel_km": 454.2882331313415,
+        "band": "Outside"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 12.284722222222229,
+        "arcmin": 737.0833333333337,
+        "parallel_km": 442.2872231201675,
+        "band": "Outside"
+      }
+    ],
+    "scope": "UNESCO property reference",
+    "kind": "Arctic refuge / paleontology",
+    "chronology": "Pleistocene to Holocene",
+    "confidence": "High general fossil and environmental context",
+    "hydrology": "Arctic shelf",
+    "geology": "Island and continental shelf",
+    "observation": "Island is a documented mammoth refuge and natural heritage area.",
+    "limit": "Dateline comparison; property point not fossil site.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1023/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1023/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "71.1888889, -179.7152778 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP007",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Commander Islands, Russia",
+    "name": "Commander Islands",
+    "lat": 54.9058,
+    "lon": 166.8772,
+    "offset": -0.12279999999998381,
+    "arcmin": -7.367999999999029,
+    "parallel_km": 7.876879360298103,
+    "band": "Core",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.12279999999998381,
+        "arcmin": -7.367999999999029,
+        "parallel_km": 7.876879360298103,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.45613333333335504,
+        "arcmin": -27.368000000001302,
+        "parallel_km": 29.258202270993102,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -0.7894666666666126,
+        "arcmin": -47.367999999996755,
+        "parallel_km": 50.63952518168082,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.1227999999999838,
+        "arcmin": -67.36799999999903,
+        "parallel_km": 72.02084809237581,
+        "band": "Regional"
+      }
+    ],
+    "scope": "KBA central reference; archipelago, not individual landform",
+    "kind": "Island arc / marine ecosystem",
+    "chronology": "Cenozoic geological setting; modern ecological designation",
+    "confidence": "High regional setting",
+    "hydrology": "North Pacific / Bering Sea",
+    "geology": "Volcanic island arc",
+    "observation": "Archipelago spans the meridian family; offshore gradients are steep.",
+    "limit": "Regional centroid cannot establish a narrow signal.",
+    "coordinate_source": "https://www.keybiodiversityareas.org/en/site/factsheet/16480",
+    "evidence_source": "https://whc.unesco.org/en/tentativelists/1997/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "54.9058000, 166.8772000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP010",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Marshall Islands",
+    "name": "Kwajalein tide station",
+    "lat": 8.731666666666667,
+    "lon": 167.73666666666668,
+    "offset": 0.07000000000005002,
+    "arcmin": 4.200000000003001,
+    "parallel_km": 7.702646095894651,
+    "band": "Core",
+    "nearest_anchor": "P",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.7366666666666788,
+        "arcmin": 44.20000000000073,
+        "parallel_km": 81.06118034245378,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 0.40333333333330756,
+        "arcmin": 24.199999999998454,
+        "parallel_km": 44.38191321916795,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 0.07000000000005002,
+        "arcmin": 4.200000000003001,
+        "parallel_km": 7.702646095894651,
+        "band": "Core"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.2633333333333212,
+        "arcmin": -15.799999999999272,
+        "parallel_km": 28.976621027391168,
+        "band": "Core"
+      }
+    ],
+    "scope": "NOAA public tide gauge",
+    "kind": "Modern sea-level observation",
+    "chronology": "Station established 1946",
+    "confidence": "High measured location; modern series",
+    "hydrology": "Tidal lagoon",
+    "geology": "Reef atoll",
+    "observation": "Public tide records provide modern sea-level calibration.",
+    "limit": "Tide gauge does not date past shoreline or occupations.",
+    "coordinate_source": "https://www.tidesandcurrents.noaa.gov/stationhome.html?id=1820000",
+    "evidence_source": "https://www.tidesandcurrents.noaa.gov/stationhome.html?id=1820000",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "8.7316667, 167.7366667 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP013",
+    "atlas": "WP7",
+    "role": "Comparison",
+    "region": "Solomon Islands",
+    "name": "East Rennell",
+    "lat": -11.68333,
+    "lon": 160.33333,
+    "offset": -6.666670000000067,
+    "arcmin": -400.00020000000404,
+    "parallel_km": 726.8544569228004,
+    "band": "Outside",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -6.666670000000067,
+        "arcmin": -400.00020000000404,
+        "parallel_km": 726.8544569228004,
+        "band": "Outside"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -7.000003333333325,
+        "arcmin": -420.0001999999995,
+        "parallel_km": 763.1971615975795,
+        "band": "Outside"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -7.333336666666696,
+        "arcmin": -440.00020000000177,
+        "parallel_km": 799.5398662723708,
+        "band": "Outside"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -7.666670000000067,
+        "arcmin": -460.00020000000404,
+        "parallel_km": 835.8825709471623,
+        "band": "Outside"
+      }
+    ],
+    "scope": "UNESCO property reference",
+    "kind": "Raised coral atoll / lake",
+    "chronology": "Quaternary uplift; modern lake",
+    "confidence": "High regional geology",
+    "hydrology": "Lake Tegano",
+    "geology": "Raised reef limestone",
+    "observation": "Large uplifted atoll contains a former lagoon.",
+    "limit": "Outside-band comparison: uplift, not glacial sea level alone.",
+    "coordinate_source": "https://whc.unesco.org/en/list/854/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/854/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-11.6833300, 160.3333300 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP018",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Vanuatu",
+    "name": "Ambae volcano",
+    "lat": -15.389,
+    "lon": 167.835,
+    "offset": -0.16499999999996362,
+    "arcmin": -9.899999999997817,
+    "parallel_km": 17.713342474444225,
+    "band": "Core",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.8350000000000364,
+        "arcmin": 50.10000000000218,
+        "parallel_km": 89.64024827978689,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 0.5016666666666652,
+        "arcmin": 30.09999999999991,
+        "parallel_km": 53.855718028372436,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 0.16833333333329392,
+        "arcmin": 10.099999999997635,
+        "parallel_km": 18.071187776958006,
+        "band": "Core"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.16499999999996362,
+        "arcmin": -9.899999999997817,
+        "parallel_km": 17.713342474444225,
+        "band": "Core"
+      }
+    ],
+    "scope": "GVP volcano reference",
+    "kind": "Shield volcano and crater lakes",
+    "chronology": "Quaternary / Holocene active system",
+    "confidence": "High documented geology",
+    "hydrology": "Three summit crater lakes",
+    "geology": "Basaltic shield; subduction zone",
+    "observation": "GVP documents rift zone and nested calderas.",
+    "limit": "Natural linear terrain control.",
+    "coordinate_source": "https://volcano.si.edu/volcano.cfm?vn=257030",
+    "evidence_source": "https://volcano.si.edu/volcano.cfm?vn=257030",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-15.3890000, 167.8350000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP020",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Caledonia",
+    "name": "Grand Lagon Sud",
+    "lat": -22.5125,
+    "lon": 166.9597222222222,
+    "offset": -0.04027777777776009,
+    "arcmin": -2.4166666666656056,
+    "parallel_km": 4.144059799490262,
+    "band": "Core",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.04027777777776009,
+        "arcmin": -2.4166666666656056,
+        "parallel_km": 4.144059799490262,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.3736111111111313,
+        "arcmin": -22.41666666666788,
+        "parallel_km": 38.439727105635534,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -0.7069444444443889,
+        "arcmin": -42.41666666666333,
+        "parallel_km": 72.73539441176911,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.04027777777776,
+        "arcmin": -62.416666666665606,
+        "parallel_km": 107.03106171791435,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO component reference",
+    "kind": "Reef and lagoon",
+    "chronology": "Modern reef; Quaternary sea-level history context",
+    "confidence": "High designated feature; local chronology not assigned",
+    "hydrology": "Barrier reef lagoon",
+    "geology": "Coral carbonate platform",
+    "observation": "Large reef-lagoon component lies in core band.",
+    "limit": "No depth estimate at reference point.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1115/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1115/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-22.5125000, 166.9597222 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP021",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Caledonia",
+    "name": "Zone Côtière Ouest",
+    "lat": -21.6425,
+    "lon": 165.65611111111113,
+    "offset": -1.3438888888888414,
+    "arcmin": -80.63333333333048,
+    "parallel_km": 139.11798290104565,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -1.3438888888888414,
+        "arcmin": -80.63333333333048,
+        "parallel_km": 139.11798290104565,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -1.6772222222222126,
+        "arcmin": -100.63333333333276,
+        "parallel_km": 173.62430358754412,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -2.010555555555584,
+        "arcmin": -120.63333333333503,
+        "parallel_km": 208.13062427404262,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -2.3438888888888414,
+        "arcmin": -140.63333333333048,
+        "parallel_km": 242.63694496052935,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO component reference",
+    "kind": "Reef and lagoon",
+    "chronology": "Modern reef system",
+    "confidence": "High designated feature",
+    "hydrology": "Western coastal lagoon",
+    "geology": "Coral carbonate platform",
+    "observation": "Separate western lagoon component.",
+    "limit": "Related to Grand Lagon Sud; not independent global observations.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1115/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1115/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-21.6425000, 165.6561111 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP022",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Caledonia",
+    "name": "Ouvéa and Beautemps-Beaupré",
+    "lat": -20.560277777777777,
+    "lon": 166.47,
+    "offset": -0.5299999999999727,
+    "arcmin": -31.799999999998363,
+    "parallel_km": 55.26408313541105,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.5299999999999727,
+        "arcmin": -31.799999999998363,
+        "parallel_km": 55.26408313541105,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.8633333333333439,
+        "arcmin": -51.80000000000064,
+        "parallel_km": 90.02136812624134,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.1966666666667152,
+        "arcmin": -71.80000000000291,
+        "parallel_km": 124.77865311707166,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.5299999999999727,
+        "arcmin": -91.79999999999836,
+        "parallel_km": 159.53593810789008,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO component reference",
+    "kind": "Atoll and reef",
+    "chronology": "Modern reef system",
+    "confidence": "High designated feature",
+    "hydrology": "Atoll lagoon",
+    "geology": "Coral carbonate platform",
+    "observation": "Distinct reef component of same serial property.",
+    "limit": "Not direct bathymetric sounding.",
+    "coordinate_source": "https://whc.unesco.org/en/list/1115/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/1115/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-20.5602778, 166.4700000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP023",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Zealandia / New Caledonia Trough",
+    "name": "IODP U1507A",
+    "lat": -26.488596666666666,
+    "lon": 166.52839833333334,
+    "offset": -0.47160166666662917,
+    "arcmin": -28.29609999999775,
+    "parallel_km": 47.0186533038795,
+    "band": "Core",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.47160166666662917,
+        "arcmin": -28.29609999999775,
+        "parallel_km": 47.0186533038795,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.8049350000000004,
+        "arcmin": -48.296100000000024,
+        "parallel_km": 80.25196340943369,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.1382683333333716,
+        "arcmin": -68.2961000000023,
+        "parallel_km": 113.48527351498788,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.4716016666666292,
+        "arcmin": -88.29609999999775,
+        "parallel_km": 146.71858362053072,
+        "band": "Regional"
+      }
+    ],
+    "scope": "Published drill-hole point",
+    "kind": "Deep ocean sediment core",
+    "chronology": "Cenozoic; drilled 2017",
+    "confidence": "High measured drilling location and depth",
+    "hydrology": "Deep Pacific water",
+    "geology": "New Caledonia Trough sediment",
+    "observation": "Water depth 3568 m; deep basin records subsidence and sedimentation.",
+    "limit": "Static −121.92 m screen cannot expose this point.",
+    "coordinate_source": "https://publications.iodp.org/proceedings/371/EXP_REPT/CHAPTERS/371_104.PDF",
+    "evidence_source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1507.html",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-26.4885967, 166.5283983 (decimal conversion of published reference)",
+    "layer": "environment",
+    "elevation_m": -3568,
+    "vertical_reference": "Published drilling water depth relative to sea surface; static screening only"
+  },
+  {
+    "id": "WP025",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Zealandia / Reinga Basin",
+    "name": "IODP U1508A",
+    "lat": -34.44817,
+    "lon": 171.343455,
+    "offset": 3.343454999999949,
+    "arcmin": 200.60729999999694,
+    "parallel_km": 307.2527555162391,
+    "band": "Extended",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 4.343454999999949,
+        "arcmin": 260.60729999999694,
+        "parallel_km": 399.1495375923382,
+        "band": "Extended"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 4.0101216666666915,
+        "arcmin": 240.6073000000015,
+        "parallel_km": 368.51727690031214,
+        "band": "Extended"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 3.6767883333333202,
+        "arcmin": 220.6072999999992,
+        "parallel_km": 337.8850162082756,
+        "band": "Extended"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 3.343454999999949,
+        "arcmin": 200.60729999999694,
+        "parallel_km": 307.2527555162391,
+        "band": "Extended"
+      }
+    ],
+    "scope": "Published drill-hole point",
+    "kind": "Deep ocean sediment core",
+    "chronology": "Cenozoic; drilled 2017",
+    "confidence": "High measured location/depth",
+    "hydrology": "Deep Pacific water",
+    "geology": "Reinga Basin",
+    "observation": "Water depth 1609 m; sediment sequence samples deformation and subsidence.",
+    "limit": "Not exposed by 400 ft sea-level drop.",
+    "coordinate_source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1508.html",
+    "evidence_source": "https://publications.iodp.org/proceedings/371/101/371_101.html",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-34.4481700, 171.3434550 (decimal conversion of published reference)",
+    "layer": "environment",
+    "elevation_m": -1609,
+    "vertical_reference": "Published drilling water depth relative to sea surface; static screening only"
+  },
+  {
+    "id": "WP026",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Zealandia",
+    "name": "IODP U1509A",
+    "lat": -34.652186666666665,
+    "lon": 165.827665,
+    "offset": -1.1723349999999755,
+    "arcmin": -70.34009999999853,
+    "parallel_km": 107.4711904459042,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -1.1723349999999755,
+        "arcmin": -70.34009999999853,
+        "parallel_km": 107.4711904459042,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -1.5056683333333467,
+        "arcmin": -90.3401000000008,
+        "parallel_km": 138.02877863412647,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.839001666666718,
+        "arcmin": -110.34010000000308,
+        "parallel_km": 168.58636682234877,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -2.1723349999999755,
+        "arcmin": -130.34009999999853,
+        "parallel_km": 199.14395501056057,
+        "band": "Regional"
+      }
+    ],
+    "scope": "Published drill-hole point",
+    "kind": "Deep ocean sediment core",
+    "chronology": "Cenozoic; drilled 2017",
+    "confidence": "High measured location/depth",
+    "hydrology": "Deep Pacific water",
+    "geology": "New Caledonia Trough margin",
+    "observation": "Hole-specific depth 2913 m; record of sedimentation and deformation.",
+    "limit": "Static sea-level drop cannot expose this point.",
+    "coordinate_source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1509.pdf",
+    "evidence_source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1509.html",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-34.6521867, 165.8276650 (decimal conversion of published reference)",
+    "layer": "environment",
+    "elevation_m": -2913,
+    "vertical_reference": "Published drilling water depth relative to sea surface; static screening only"
+  },
+  {
+    "id": "WP027",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Zealandia",
+    "name": "Zealandia continent",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Regional tectonic continent; no single point",
+    "kind": "Continental crust / submerged continent",
+    "chronology": "Late Cretaceous rifting to present",
+    "confidence": "High geological synthesis",
+    "hydrology": "Southwest Pacific",
+    "geology": "Thinned continental crust",
+    "observation": "Published synthesis identifies ~94% submerged continent.",
+    "limit": "Most submergence is not a consequence of last glacial flooding.",
+    "coordinate_source": null,
+    "evidence_source": "https://doi.org/10.1130/GSATG321A.1",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "Not established / withheld",
+    "layer": "environment"
+  },
+  {
+    "id": "WP029",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Aotearoa New Zealand",
+    "name": "Lake Ōhau moraines",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Glacial landscape; no single verified point",
+    "kind": "Glacial moraine chronology",
+    "chronology": "32,520±970 to 18,220±500 years",
+    "confidence": "High published cosmogenic dating; individual ages vary",
+    "hydrology": "Glacial lake and meltwater",
+    "geology": "Glacial till",
+    "observation": "Dated moraine sequence documents Late Pleistocene ice fluctuations.",
+    "limit": "Moraine age is not corridor age.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.sciencedirect.com/science/article/pii/S0277379112004386",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "Not established / withheld",
+    "layer": "environment"
+  },
+  {
+    "id": "WP031",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Aotearoa New Zealand",
+    "name": "Te Wāhipounamu",
+    "lat": -45.036027777777775,
+    "lon": 167.3196111111111,
+    "offset": -0.013722222222213531,
+    "arcmin": -0.8233333333328119,
+    "parallel_km": 1.0812755260922016,
+    "band": "Core",
+    "nearest_anchor": "O",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.319611111111044,
+        "arcmin": 19.17666666666264,
+        "parallel_km": 25.184526727170326,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.013722222222213531,
+        "arcmin": -0.8233333333328119,
+        "parallel_km": 1.0812755260922016,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -0.34705555555558476,
+        "arcmin": -20.823333333335086,
+        "parallel_km": 27.347077779363683,
+        "band": "Core"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.680388888888956,
+        "arcmin": -40.82333333333736,
+        "parallel_km": 53.61288003263516,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO 2.6-million-hectare property reference",
+    "kind": "Glaciated mountain landscape",
+    "chronology": "Quaternary glaciations; modern heritage",
+    "confidence": "High regional glacial geology",
+    "hydrology": "Fiords, lakes and rivers",
+    "geology": "Glacial erosion and uplift",
+    "observation": "Official property reference is 49.4 arcseconds west of 167°20′E.",
+    "limit": "Broad property locator; not a measured corridor or site center.",
+    "coordinate_source": "https://whc.unesco.org/en/list/551/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/551/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-45.0360278, 167.3196111 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP032",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Aotearoa New Zealand",
+    "name": "Lake Te Anau",
+    "lat": -45.2,
+    "lon": 167.8,
+    "offset": 0.13333333333332575,
+    "arcmin": 7.999999999999545,
+    "parallel_km": 10.476273203248073,
+    "band": "Core",
+    "nearest_anchor": "P",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.7999999999999545,
+        "arcmin": 47.99999999999727,
+        "parallel_km": 62.85763921948845,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 0.466666666666697,
+        "arcmin": 28.00000000000182,
+        "parallel_km": 36.66695621137273,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 0.13333333333332575,
+        "arcmin": 7.999999999999545,
+        "parallel_km": 10.476273203248073,
+        "band": "Core"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.20000000000004547,
+        "arcmin": -12.000000000002728,
+        "parallel_km": 15.714409804876578,
+        "band": "Core"
+      }
+    ],
+    "scope": "Gazetteer lake reference; approximate",
+    "kind": "Glacial lake",
+    "chronology": "Quaternary glacial setting",
+    "confidence": "High broad origin; no individual chronology assigned",
+    "hydrology": "Lake / Waiau catchment",
+    "geology": "Glacially shaped bedrock basin",
+    "observation": "Lake within Te Wāhipounamu region.",
+    "limit": "Related to heritage property; not independent alignment point.",
+    "coordinate_source": "https://geographic.org/geographic_names/name.php?c=new_zealand&fid=4467&uni=-2165473",
+    "evidence_source": "https://whc.unesco.org/en/list/551/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-45.2000000, 167.8000000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP034",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Zealand subantarctic",
+    "name": "Snares Islands",
+    "lat": -48.03333333333333,
+    "lon": 166.58333333333334,
+    "offset": -0.41666666666662877,
+    "arcmin": -24.999999999997726,
+    "parallel_km": 31.073861812568943,
+    "band": "Core",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.41666666666662877,
+        "arcmin": -24.999999999997726,
+        "parallel_km": 31.073861812568943,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.75,
+        "arcmin": -45,
+        "parallel_km": 55.932951262629174,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.0833333333332575,
+        "arcmin": -64.99999999999545,
+        "parallel_km": 80.79204071268094,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.4166666666666288,
+        "arcmin": -84.99999999999773,
+        "parallel_km": 105.6511301627412,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO serial property component reference",
+    "kind": "Subantarctic island ecosystem",
+    "chronology": "Modern; geological history not dated here",
+    "confidence": "High heritage designation",
+    "hydrology": "Southern Ocean",
+    "geology": "Island bedrock",
+    "observation": "Component supports distinctive marine-linked ecosystems.",
+    "limit": "Not a surveyed transect.",
+    "coordinate_source": "https://whc.unesco.org/en/list/0877/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/877/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-48.0333333, 166.5833333 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP035",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Zealand subantarctic",
+    "name": "Auckland Islands",
+    "lat": -50.666271944444446,
+    "lon": 166.108325,
+    "offset": -0.8916749999999638,
+    "arcmin": -53.50049999999783,
+    "parallel_km": 63.041466979935905,
+    "band": "Regional",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": -0.8916749999999638,
+        "arcmin": -53.50049999999783,
+        "parallel_km": 63.041466979935905,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -1.225008333333335,
+        "arcmin": -73.5005000000001,
+        "parallel_km": 86.60815027446424,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -1.5583416666665926,
+        "arcmin": -93.50049999999555,
+        "parallel_km": 110.1748335689845,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -1.8916749999999638,
+        "arcmin": -113.50049999999783,
+        "parallel_km": 133.74151686351286,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO component reference",
+    "kind": "Subantarctic island ecosystem",
+    "chronology": "Modern; geological history not dated here",
+    "confidence": "High heritage designation",
+    "hydrology": "Southern Ocean",
+    "geology": "Island bedrock and glacial landforms",
+    "observation": "Subantarctic island group forms a separate component.",
+    "limit": "Not a land bridge inference.",
+    "coordinate_source": "https://whc.unesco.org/en/list/0877/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/877/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-50.6662719, 166.1083250 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP036",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "New Zealand subantarctic",
+    "name": "Campbell Island",
+    "lat": -52.55,
+    "lon": 169.15,
+    "offset": 1.1499999999999773,
+    "arcmin": 68.99999999999864,
+    "parallel_km": 78.00814189542179,
+    "band": "Regional",
+    "nearest_anchor": "Q",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 2.1499999999999773,
+        "arcmin": 128.99999999999864,
+        "parallel_km": 145.84130876100727,
+        "band": "Regional"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": 1.816666666666606,
+        "arcmin": 108.99999999999636,
+        "parallel_km": 123.23025313914287,
+        "band": "Regional"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": 1.4833333333333485,
+        "arcmin": 89.00000000000091,
+        "parallel_km": 100.61919751728618,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": 1.1499999999999773,
+        "arcmin": 68.99999999999864,
+        "parallel_km": 78.00814189542179,
+        "band": "Regional"
+      }
+    ],
+    "scope": "UNESCO component reference",
+    "kind": "Subantarctic island ecosystem",
+    "chronology": "Modern; geological history not dated here",
+    "confidence": "High heritage designation",
+    "hydrology": "Southern Ocean",
+    "geology": "Island bedrock",
+    "observation": "Separate serial heritage component.",
+    "limit": "No evidence of corridor at point.",
+    "coordinate_source": "https://whc.unesco.org/en/list/0877/maps/",
+    "evidence_source": "https://whc.unesco.org/en/list/877/",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-52.5500000, 169.1500000 (decimal conversion of published reference)",
+    "layer": "environment"
+  },
+  {
+    "id": "WP037",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Antarctica / Ross Sea",
+    "name": "Western Ross Sea sediment cores",
+    "lat": null,
+    "lon": null,
+    "offset": null,
+    "arcmin": null,
+    "parallel_km": null,
+    "band": "No point",
+    "nearest_anchor": null,
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": null,
+        "arcmin": null,
+        "parallel_km": null,
+        "band": "No point"
+      }
+    ],
+    "scope": "Study transect around 167°E; no individual verified pair",
+    "kind": "Late Quaternary marine sediment records",
+    "chronology": "Late Quaternary; northern site marine after ~20 ka BP",
+    "confidence": "Moderate published radiocarbon interpretation",
+    "hydrology": "Ross Sea / ice shelf",
+    "geology": "Glacial marine sediments",
+    "observation": "Three cores provide evidence of regional ice and marine changes.",
+    "limit": "No exact site pairs assigned; local reservoir and age-model issues.",
+    "coordinate_source": null,
+    "evidence_source": "https://www.cambridge.org/core/journals/annals-of-glaciology/article/late-quaternary-paleoenvironment-of-the-ross-sea-continental-shelf-antarctica/082E9B631F2CEF9A56B4C0BF5C684CEA",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "Not established / withheld",
+    "layer": "environment"
+  },
+  {
+    "id": "WP038",
+    "atlas": "WP7",
+    "role": "Inventory",
+    "region": "Antarctica / Ross Ice Shelf",
+    "name": "ANDRILL AND-1B",
+    "lat": -77.9,
+    "lon": 167.1,
+    "offset": 0.10000000000002274,
+    "arcmin": 6.000000000001364,
+    "parallel_km": 2.3409665548413368,
+    "band": "Core",
+    "nearest_anchor": "N",
+    "band_reference": "Nearest N/O/P/Q; shortest wrapped offset, east positive",
+    "anchors": [
+      {
+        "id": "N",
+        "label": "167°00′E",
+        "offset": 0.10000000000002274,
+        "arcmin": 6.000000000001364,
+        "parallel_km": 2.3409665548413368,
+        "band": "Core"
+      },
+      {
+        "id": "O",
+        "label": "167°20′E",
+        "offset": -0.2333333333333485,
+        "arcmin": -14.00000000000091,
+        "parallel_km": 5.462255294628899,
+        "band": "Core"
+      },
+      {
+        "id": "P",
+        "label": "167°40′E",
+        "offset": -0.566666666666606,
+        "arcmin": -33.99999999999636,
+        "parallel_km": 13.265477144096472,
+        "band": "Regional"
+      },
+      {
+        "id": "Q",
+        "label": "168°00′E",
+        "offset": -0.8999999999999773,
+        "arcmin": -53.999999999998636,
+        "parallel_km": 21.068698993566706,
+        "band": "Regional"
+      }
+    ],
+    "scope": "Published approximate drill-site reference",
+    "kind": "Long marine / glacial sediment core",
+    "chronology": "Record extending ~13.57 Ma",
+    "confidence": "High published age model; gaps and uncertainties",
+    "hydrology": "Ross Ice Shelf / marine basin",
+    "geology": "Glacial marine sediment",
+    "observation": "Stratigraphy records ice-sheet and ocean changes over millions of years.",
+    "limit": "Core length is not seafloor depth; ice and bedrock distinct.",
+    "coordinate_source": "https://doi.org/10.1016/j.gloplacha.2013.09.015",
+    "evidence_source": "https://doi.org/10.1016/j.gloplacha.2013.09.015",
+    "provenance": "Published paleoenvironmental / geological source",
+    "original_coordinate": "-77.9000000, 167.1000000 (decimal conversion of published reference)",
+    "layer": "environment"
+  }
+]);
+D.paleo_scenarios.depths_m.push(...[
+  {
+    "name": "IODP U1507A",
+    "elevation": -3568,
+    "source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1507.html"
+  },
+  {
+    "name": "IODP U1508A",
+    "elevation": -1609,
+    "source": "https://publications.iodp.org/proceedings/371/101/371_101.html"
+  },
+  {
+    "name": "IODP U1509A",
+    "elevation": -2913,
+    "source": "https://iodp.tamu.edu/scienceops/sitesumm/371/371_ss1509.html"
+  }
+]);
+})(window.STUDIO_DATA);
