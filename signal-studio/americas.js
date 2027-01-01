@@ -1897,4 +1897,58 @@ D.archaeology.push({
   "original_coordinate": "41°30′17″S, 73°12′16″W (first UNESCO boundary reference)",
   "layer": "archaeology"
 });
+D.archaeology.push({
+  "id": "AM036",
+  "atlas": "AM3",
+  "role": "Inventory",
+  "region": "Québec City, Canada",
+  "name": "Citadelle of Québec",
+  "lat": 46.80818055555555,
+  "lon": -71.20718055555555,
+  "offset": 0.4594861111111186,
+  "arcmin": 27.569166666667115,
+  "parallel_km": 35.07154950360472,
+  "band": "Core",
+  "nearest_anchor": "B",
+  "band_reference": "Nearest of A/B/C; separate metrics retained",
+  "anchors": [
+    {
+      "id": "A",
+      "label": "72°40′W",
+      "offset": 1.4594861111111186,
+      "arcmin": 87.56916666666712,
+      "parallel_km": 111.39931797259177,
+      "band": "Regional"
+    },
+    {
+      "id": "B",
+      "label": "71°40′W",
+      "offset": 0.4594861111111186,
+      "arcmin": 27.569166666667115,
+      "parallel_km": 35.07154950360472,
+      "band": "Core"
+    },
+    {
+      "id": "C",
+      "label": "73°W",
+      "offset": 1.7928194444444472,
+      "arcmin": 107.56916666666683,
+      "parallel_km": 136.84190746225377,
+      "band": "Regional"
+    }
+  ],
+  "scope": "User-provided screenshot coordinate for fort reference; point not independently surveyed",
+  "kind": "Bastioned star-shaped fortification / architecture",
+  "chronology": "Current main complex 1819–1831 construction (Parks Canada); earlier fortifications and later modifications",
+  "confidence": "High official architectural identification; coordinate supplied by user, no orientation survey",
+  "hydrology": "Cap Diamant promontory overlooking St. Lawrence River",
+  "geology": "Bedrock promontory / slope",
+  "observation": "Parks Canada documents irregular polygonal star-shaped fortification; user supplied oblique relief-like and aerial comparison imagery.",
+  "limit": "No image georeferencing, bastion azimuth or alignment measured; screenshot has no verified DEM source or north orientation. Site coordinates cannot establish an engineered global lattice or earlier use.",
+  "coordinate_source": null,
+  "evidence_source": "https://www.pc.gc.ca/apps/dfhd/page_fhbro_eng.aspx?i=41276&id=4628",
+  "provenance": "User-provided image IMG_0110.jpeg (2027-01-01); screenshot coordinates transcribed; Parks Canada separate historical source. Image not republished.",
+  "original_coordinate": "46°48′29.45″N, 71°12′25.85″W",
+  "layer": "archaeology"
+});
 })(window.STUDIO_DATA);
