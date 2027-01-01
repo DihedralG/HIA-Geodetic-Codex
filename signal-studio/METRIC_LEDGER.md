@@ -38,3 +38,8 @@ Preserve inventory sources and dating caveats. Keep independent DEM, survey reso
 - Candidate differences: 133.854′ / 248.74 km north; 113.854′ / 211.58 km south, both equatorward of the respective circles (WGS84 meridional distances). No change to physical location is implied.
 - Approximate 22.1–24.5° obliquity range yields ideal polar latitude 65.5–67.9°, not the two candidate values. No claim that either candidate was an astronomical polar circle in the Quaternary. No extrapolation of IAU short-term polynomial to deep time; use a validated orbital solution separately.
 - 96 algebraic lattice intersections retained independently of archaeological and geophysical observations. No new registry entries, terrain widths or confirmed signals.
+
+## Midlatitude closeout (Atlas 010)
+- Z1/Z2/Z3/Z4 = +1960/+2020/+2080/−1940 arcminutes. Existing registered reported parallels; no new candidate.
+- Québec Citadel user screenshot coordinate −71.2071805556°, +46.8081805556°; B (−71°40′) difference +27.569167′ = 35.07155 km WGS84 parallel distance. Broad core band only, not a nominal-width correspondence.
+- 24 sixfold meridians × 10 latitude references (8 reported parallels + 2 astronomical mean circles at fixed 2027 epoch) = 240 coordinate intersections, not 240 site discoveries. Existing 36-line registry unchanged.
