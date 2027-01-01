@@ -32,3 +32,9 @@ NASA: https://science.nasa.gov/science-research/earth-science/climate-science/mi
 
 ## Release boundary
 Preserve inventory sources and dating caveats. Keep independent DEM, survey resolution and alignment controls, actual GIA fields, orbital series, and matched comparison analyses as future validation tasks. No further interpretive inference required to publish the research preview.
+
+## Polar-circle epoch (Atlas 009)
+- V = 64°20′N and W = 64°40′S are fixed reported candidate parallels. X/Y = ±66.564233395° are ideal astronomical mean polar-circle latitudes at 2027-01-01 12:00 TT, computed by IAU 2006 mean obliquity (IERS Eq. 5.40; https://iers-conventions.obspm.fr/content/chapter5/icc5.pdf). Mean tilt = 23.435766605°.
+- Candidate differences: 133.854′ / 248.74 km north; 113.854′ / 211.58 km south, both equatorward of the respective circles (WGS84 meridional distances). No change to physical location is implied.
+- Approximate 22.1–24.5° obliquity range yields ideal polar latitude 65.5–67.9°, not the two candidate values. No claim that either candidate was an astronomical polar circle in the Quaternary. No extrapolation of IAU short-term polynomial to deep time; use a validated orbital solution separately.
+- 96 algebraic lattice intersections retained independently of archaeological and geophysical observations. No new registry entries, terrain widths or confirmed signals.
