@@ -35,9 +35,12 @@ This interface is intentionally non-destructive: it does not alter existing Code
 - Sources for the Atlantic records are row-level. Rekeiz, Nomoli, broad shelf features unlocated until verified; Yengema town and approximate Bizmoune points not suitable for narrow-corridor testing. Do not count historical or regional reference points as direct evidence for long-lived cultural connectivity. Debris/erosion, grid seams, resampling and independent DEM controls remain mandatory.
 
 ## v0.3 — planetary framework
-GeoSignal Mapping is the umbrella methodology; Signal Studio is the research interface; the Geodetic Codex is the Earth-focused collection. Existing directory paths and original inventory files are retained. The visualizer is still a draft, not a published release.
+GeoSignal Mapping is the umbrella methodology; Signal Studio is the research interface; the Geodetic Codex is the Earth-focused collection. Existing directory paths and original inventory files are retained. The visualizer is an exploratory research preview; not a validated terrain detector.
 
 - Reference-independent longitude readout: subtract chosen reference in integer arcminutes modulo 21600, without altering stored WGS84 coordinates. 72°40′W maps to 0, 71°40′W to 60′, 35°40′E to 6500′, 47°20′E to 7200′. The exact GCD subdivisions 216 and 540 for the two western anchors vs 35°40′E are dimensionless counts, not physical width measurements.
 - Evidence-type solo selector acts on enabled evidence layers; corridor solo/mute remains independent. Reset restores all evidence categories. 
 - Obliquity scenario: latitude of ideal polar circles = 90° − obliquity; normalized spherical parallel spacing = sin(obliquity); WGS84 ratio additionally accounts for eccentricity of the ellipsoid. NASA describes 22.1–24.5° over the past million years (144′ total range), https://science.nasa.gov/science-research/earth-science/climate-science/milankovitch-orbital-cycles-and-their-role-in-earths-climate/. The spherical ratio range 0.38–0.40 corresponds to 22.333683–23.578178° (74.6697′ spread). 80′ is a comparison, not a verified orbit swing or crustal movement. 
 - Reference frame extension for the Moon/Mars and other bodies remains planned. Require each body's body-fixed orientation, longitude sign convention, shape/radii and epoch, illumination/obliquity history, source DEM and independent controls. No other planetary data loaded yet. IAU cartographic conventions: https://doi.org/10.1007/s10569-017-9805-5.
+
+## Reproducible metric ledger
+See [Metric ledger](METRIC_LEDGER.md) for frozen arithmetic, candidate identifiers, and explicit boundaries between calculated metrics and untested terrain or orbital interpretations.
