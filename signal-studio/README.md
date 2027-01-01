@@ -1,4 +1,4 @@
-# GeoSignal Mapping · Signal Studio v0.3
+# GeoSignal Mapping · Signal Studio v0.4
 
 A static, self-contained Geodetic Codex research interface. Open `index.html` in a browser (no server or network needed for the map, data, and controls), or serve this directory with any static HTTP server. Sources open external references. The repository's existing homepage links to this extension.
 
@@ -44,3 +44,11 @@ GeoSignal Mapping is the umbrella methodology; Signal Studio is the research int
 
 ## Reproducible metric ledger
 See [Metric ledger](METRIC_LEDGER.md) for frozen arithmetic, candidate identifiers, and explicit boundaries between calculated metrics and untested terrain or orbital interpretations.
+
+## Atlas 003 — Americas family (v0.4)
+
+34 source-linked reconnaissance records, 25 archaeological/cultural and 9 paleoenvironmental/geological. 24 coordinates or public references; 10 unlocated. A = 72°40′W (−4360′, nominal 216/540 ft), B = 71°40′W (−4300′, same reported widths), C = 73°W (−4380′, unresolved Tier 3; width unmeasured). Reported widths are not validated. Each record exists once, with a separate signed longitude offset, arcminutes, WGS84 parallel distance (km), and exclusive band for A, B and C. Positive offset = east. No point = no offset. Nearest uses minimum absolute angular distance, ties A then B then C. Union bands: core 73°30′W–71°10′W; regional envelope 75°30′W–69°10′W; extended envelope 78°W–66°40′W; exclusive inner rings are removed from outer bands. Per-anchor and union classifications are switchable. The survey bands are degrees of longitude, not physical corridor widths.
+
+The CSV is Excel-compatible (UTF-8 BOM, quoted fields) and includes reference scope, chronology and dating confidence, hydrology/geology, documented observations, research limits, coordinate and evidence URLs, and all anchor metrics. `americas.js` appends these records to the unchanged v0.3 snapshot. Points may be property references, public park references, cave entrances or approximate secondary coordinates, not surveyed carvings. No unverified exact or restricted location is invented. The Foulon gorge point is not substituted with a city centroid. Regional features are unplotted rather than assigned false precision. The Georgetown lead is explicitly unverified. Comparison status is independent of geographic band. For statistical analysis, exclude leads/proxies and use independent survey sampling plus held-out controls; counts are not evidence of predominance. Site age does not date a candidate line. No engineering, continuity, or common culture assumed. WGS84 parallel distance is not shortest geodesic distance or a terrain measurement. Earlier two atlases retain original metrics.
+
+Test: `node signal-studio/smoke.cjs` from repository root. This DOM/canvas harness verifies data, filters, selection, anchor calculations and map drawing logic; not a full browser visual test.
