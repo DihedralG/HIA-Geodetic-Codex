@@ -1842,4 +1842,59 @@ D.environment.push(...[
     "layer": "environment"
   }
 ]);
+D.archaeology.push({
+  "id": "AM035",
+  "atlas": "AM3",
+  "role": "Inventory",
+  "region": "Los Lagos, Chile",
+  "name": "Monte Verde",
+  "lat": -41.50472222222222,
+  "lon": -73.20444444444445,
+  "offset": -0.20444444444444798,
+  "arcmin": -12.266666666666879,
+  "parallel_km": 17.069087718513114,
+  "band": "Core",
+  "nearest_anchor": "C",
+  "band_reference": "Nearest of A/B/C; separate metrics retained",
+  "anchors": [
+    {
+      "id": "A",
+      "label": "72°40′W",
+      "offset": -0.5377777777777766,
+      "arcmin": -32.266666666666595,
+      "parallel_km": 44.89912204217492,
+      "band": "Regional"
+    },
+    {
+      "id": "B",
+      "label": "71°40′W",
+      "offset": -1.5377777777777766,
+      "arcmin": -92.2666666666666,
+      "parallel_km": 128.38922501316154,
+      "band": "Regional"
+    },
+    {
+      "id": "C",
+      "label": "73°00′W",
+      "offset": -0.20444444444444798,
+      "arcmin": -12.266666666666879,
+      "parallel_km": 17.069087718513114,
+      "band": "Core"
+    }
+  ],
+  "scope": "First public UNESCO tentative-list property boundary reference; not excavation center",
+  "kind": "Waterlogged settlement / archaeological deposits",
+  "chronology": "MV-II traditionally ~14,500 cal BP; 2026 alternative Middle Holocene 8,200–4,200 BP; disputed",
+  "confidence": "High documented archaeology; chronology actively contested",
+  "hydrology": "Chinchihuapi creek / wetland peat",
+  "geology": "Alluvial deposits and peat",
+  "observation": "Documented remains of structures, worked wood, plants and fauna. Earlier study proposes intermittent activity ~18,500–14,500 cal BP.",
+  "limit": "2026 stratigraphic redating disputed by original researchers; neither age is adopted as conclusive. Site lies outside southern latitude core; no terrain age inferred.",
+  "coordinate_source": "https://whc.unesco.org/en/tentativelists/1873/",
+  "evidence_source": "https://doi.org/10.1126/science.adw9217",
+  "related": "https://doi.org/10.1371/journal.pone.0141923",
+  "provenance": "Original excavation study DOI 10.1371/journal.pone.0141923; 2026 competing study DOI 10.1126/science.adw9217; response https://www.reuters.com/science/researchers-defend-older-age-key-archaeological-site-chile-2026-08-31/",
+  "original_coordinate": "41°30′17″S, 73°12′16″W (first UNESCO boundary reference)",
+  "layer": "archaeology"
+});
 })(window.STUDIO_DATA);
